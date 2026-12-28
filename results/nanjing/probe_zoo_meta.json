@@ -1,0 +1,85 @@
+{
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "numpy": "2.0.2",
+  "scikit-learn": "1.10.0",
+  "rasterio": "1.5.2",
+  "geotessera": "0.11.1",
+  "mlflow": "3.19.0",
+  "duckdb": "2.0.1",
+  "upstream_repo": "https://github.com/isan-miguel/tessera-demo",
+  "upstream_commit": "a2d42799e3c0ca05dad689f567363b9339df10d5",
+  "class_names": {
+    "10": "tree_cover",
+    "20": "shrubland",
+    "30": "grassland",
+    "40": "cropland",
+    "50": "built_up",
+    "60": "bare",
+    "70": "snow_ice",
+    "80": "water",
+    "90": "wetland",
+    "95": "mangrove",
+    "100": "moss_lichen"
+  },
+  "experiment": "probe_zoo",
+  "models": [
+    "lr",
+    "rf",
+    "mlp"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "train_blocks": [
+    1,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22
+  ],
+  "val_blocks": [
+    2,
+    4,
+    13,
+    23,
+    24
+  ],
+  "test_blocks": [
+    0,
+    3,
+    7,
+    8,
+    20
+  ],
+  "train_pool_size": 120629,
+  "test_size": 215616,
+  "classes": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    80,
+    90
+  ],
+  "notes": {
+    "lr": "StandardScaler + LogisticRegression(C=1.0, class_weight=balanced, lbfgs, max_iter=1000)",
+    "rf": "RandomForest(100 trees, max_depth=20, min_samples_leaf=2, class_weight=balanced_subsample, n_jobs=-1)",
+    "mlp": "StandardScaler + MLP(64 hidden, relu, adam, batch=256, early_stopping=True, validation_fraction=0.1, max_iter=60)"
+  }
+}

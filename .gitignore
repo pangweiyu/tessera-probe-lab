@@ -1,0 +1,17 @@
+data/
+outputs/
+mlruns/
+.cache/
+# geotessera pooch cache
+global_0.1_degree_representation/
+global_0.1_degree_tiff_all/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+pytest-of-*/
+.venv/
+*.egg-info/
+build/
+dist/
+.DS_Store

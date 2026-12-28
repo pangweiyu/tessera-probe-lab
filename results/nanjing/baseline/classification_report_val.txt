@@ -1,0 +1,14 @@
+              precision    recall  f1-score   support
+
+  tree_cover       0.70      0.74      0.72     45553
+   shrubland       0.00      0.12      0.00         8
+   grassland       0.34      0.55      0.42     10994
+    cropland       0.71      0.61      0.66     20298
+    built_up       0.89      0.68      0.77    116311
+        bare       0.17      0.63      0.27      7062
+       water       0.98      0.94      0.96     16866
+     wetland       0.00      0.00      0.00         2
+
+    accuracy                           0.70    217094
+   macro avg       0.47      0.54      0.47    217094
+weighted avg       0.79      0.70      0.73    217094

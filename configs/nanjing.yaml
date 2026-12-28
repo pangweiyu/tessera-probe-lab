@@ -1,0 +1,48 @@
+# Nanjing tile config (global Tessera v1.1-dclimate embeddings).
+# Cell: 118.65-118.75 E, 32.00-32.10 N (centre 118.70 E, 32.05 N).
+# The global store is a different embedding variant from the Cambridge NPY
+# tiles, so Nanjing and Cambridge numbers must not be compared directly.
+
+aoi:
+  name: "Nanjing"
+  lon: 118.70
+  lat: 32.05
+  bbox: [118.65, 32.00, 118.75, 32.10]
+  year: 2024
+
+embedding:
+  n_channels: 128
+  expected_dtype: "int8"
+  backend: "zarr"
+  dataset_version: "v1.1"
+  dataset_variant: "dclimate"
+  via_gateway: true
+
+worldcover:
+  stac_endpoint: "https://planetarycomputer.microsoft.com/api/stac/v1"
+  collection: "esa-worldcover"
+  year: 2021
+  drop_classes: [0, 95, 100]
+
+split:
+  grid: 5
+  train_blocks: 15
+  val_blocks: 5
+  test_blocks: 5
+  seed: 42
+
+train:
+  max_iter: 1000
+  C: 1.0
+  subsample_per_class: 20000
+
+paths:
+  data_dir: "data/nanjing"
+  outputs_dir: "outputs/nanjing"
+  mlruns_dir: "outputs/nanjing/mlruns"
+  parquet_path: "data/nanjing/pixels.parquet"
+  embedding_npy: "data/nanjing/tile_emb.npy"
+  embedding_meta_json: "data/nanjing/tile_emb_meta.json"
+  worldcover_tif: "data/nanjing/worldcover_tile.tif"
+  classified_cog: "outputs/nanjing/classified_cog.tif"
+  model_path: "outputs/nanjing/model.joblib"

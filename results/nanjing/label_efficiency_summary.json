@@ -1,0 +1,100 @@
+{
+  "0.01": {
+    "n_train_mean": 1207.0,
+    "accuracy_mean": 0.7822230261205105,
+    "accuracy_std": 0.006201016651498285,
+    "macro_f1_mean": 0.42616144544085355,
+    "macro_f1_std": 0.007093378762540542,
+    "weighted_f1_mean": 0.7971414853698433,
+    "weighted_f1_std": 0.005492690158370369,
+    "fit_seconds_mean": 0.21444000000000002,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "0.05": {
+    "n_train_mean": 6031.0,
+    "accuracy_mean": 0.7952146408429801,
+    "accuracy_std": 0.004206639316727393,
+    "macro_f1_mean": 0.44871894386699757,
+    "macro_f1_std": 0.004536068244545922,
+    "weighted_f1_mean": 0.8106221636178272,
+    "weighted_f1_std": 0.0037512777785600132,
+    "fit_seconds_mean": 0.8145199999999999,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "0.1": {
+    "n_train_mean": 12062.0,
+    "accuracy_mean": 0.7960364722469575,
+    "accuracy_std": 0.002093756210678382,
+    "macro_f1_mean": 0.4488263927293975,
+    "macro_f1_std": 0.004037185201212171,
+    "weighted_f1_mean": 0.8127328945455007,
+    "weighted_f1_std": 0.0022309041435775827,
+    "fit_seconds_mean": 1.5493199999999998,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "0.25": {
+    "n_train_mean": 30157.0,
+    "accuracy_mean": 0.7977163104778867,
+    "accuracy_std": 0.0020631965143973665,
+    "macro_f1_mean": 0.452105609400952,
+    "macro_f1_std": 0.0015730096940517412,
+    "weighted_f1_mean": 0.8148085607937418,
+    "weighted_f1_std": 0.0016532439037826557,
+    "fit_seconds_mean": 16.22162,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "0.5": {
+    "n_train_mean": 60314.0,
+    "accuracy_mean": 0.7973397150489759,
+    "accuracy_std": 0.0014543838329774451,
+    "macro_f1_mean": 0.45152745744991113,
+    "macro_f1_std": 0.0013238896274560608,
+    "weighted_f1_mean": 0.8152403259859184,
+    "weighted_f1_std": 0.0011546654888025837,
+    "fit_seconds_mean": 12.141139999999998,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "1.0": {
+    "n_train_mean": 120629.0,
+    "accuracy_mean": 0.796360195903829,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.4510996982873424,
+    "macro_f1_std": 0.0,
+    "weighted_f1_mean": 0.814701792549137,
+    "weighted_f1_std": 0.0,
+    "fit_seconds_mean": 22.1535,
+    "seeds": [
+      0
+    ]
+  }
+}

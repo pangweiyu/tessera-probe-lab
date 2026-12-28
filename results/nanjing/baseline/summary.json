@@ -1,0 +1,78 @@
+{
+  "description": "Nanjing primary case: Tessera global v1.1-dclimate 2024 embeddings + WorldCover 2021, same upstream pipeline, spatial split seed 42.",
+  "aoi": {
+    "name": "Nanjing",
+    "center_lon": 118.7,
+    "center_lat": 32.05,
+    "bbox": [
+      118.65,
+      32.0,
+      118.75,
+      32.1
+    ],
+    "year": 2024,
+    "embedding_variant": "v1.1-dclimate",
+    "worldcover_year": 2021,
+    "crs": "EPSG:32650"
+  },
+  "embedding_shape": [
+    1123,
+    962,
+    128
+  ],
+  "pixels_total": 1080326,
+  "split": {
+    "grid": 5,
+    "seed": 42,
+    "train_blocks": [
+      1,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22
+    ],
+    "val_blocks": [
+      2,
+      4,
+      13,
+      23,
+      24
+    ],
+    "test_blocks": [
+      0,
+      3,
+      7,
+      8,
+      20
+    ],
+    "train_pool_after_20k_per_class_cap": 120629,
+    "test_pixels": 215616
+  },
+  "test_metrics": {
+    "accuracy": 0.796360195903829,
+    "weighted_f1": 0.814701792549137,
+    "macro_f1_8_classes_upstream": 0.4510996982873424,
+    "macro_f1_7_classes_present_in_test": 0.5155425123283913
+  },
+  "timings_seconds_on_this_machine": {
+    "zarr_region_read": "~92 (gateway, read_region)",
+    "worldcover_cog_download_parallel": 18.1,
+    "worldcover_cog_bytes": 136218188,
+    "labels_reproject": 11.8,
+    "lakehouse_build": 17.4,
+    "train_stage_including_mlflow": 85.7,
+    "full_tile_predict": 0.7,
+    "lr_pure_fit_100pct": 22.15
+  },
+  "hardware": "Windows 11, 18 logical CPUs, no GPU"
+}
